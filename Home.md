@@ -1,7 +1,9 @@
 # Gateway
 ## Usage
-Gateway is REST microservice. Example of usage:
-POST /send
+Gateway is REST microservice. Example of usage:  
+
+POST /send  
+
 	{
 		"Service": "Telegram",
 		"Message": {
